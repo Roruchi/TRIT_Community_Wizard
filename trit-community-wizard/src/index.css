@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optioneel: Achtergrond fix om witrandjes te voorkomen */
+body {
+  @apply bg-neutral-900;
+  margin: 0;
+}
